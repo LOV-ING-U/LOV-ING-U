@@ -48,10 +48,10 @@ Here are some ideas to get you started:
 
   ### See my recent project progress!
   - Project RainMind : https://github.com/LOV-ING-U/project_rainmind
-  - Project RainMind - FastAPI Ver. : https://github.com/LOV-ING-U/rainmind_fastapi
   - SNUXI(Team Project) : https://github.com/wafflestudio/23-5-team3-server
   - SWPP(SNU Course) Team Project - StyleMate : https://github.com/LOV-ING-U/swpp-2026-02-team14
   - Simple FTL Simulator : https://github.com/LOV-ING-U/ftl-simulator
+  - MySQL Lab : https://github.com/LOV-ING-U/mysql-lock-lab
 
   ### My Tech blog
   - https://lov-ing-u.github.io/
