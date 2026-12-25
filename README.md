@@ -3,7 +3,7 @@
 I'm Kihwan Kim, interested in backend and systems engineering.
 
 ### 💼 Career
-**Toss Securities** - Incoming Server Developer (2027.02 ~ )
+**Toss Securities** - Incoming Server Developer (2027.02 ~ )  
 **NAVER LABS Corp.** - Robot Web Application Developer, Intern (2026.03 ~ 2026.09)
 
 ### 🌱 Education
