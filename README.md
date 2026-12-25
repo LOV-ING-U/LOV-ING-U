@@ -1,4 +1,4 @@
-### Hi there 👋
+### 👋 Hi there
 
 I'm Kihwan Kim, interested in backend and systems engineering.
 
