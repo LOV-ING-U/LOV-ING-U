@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I am Kihwan Kim who is interested in Backend and System Engineering.
+I'm Kihwan Kim, interested in backend and systems engineering.
 
 ### 💼 Career
 - **Toss Securities** - Incoming Server Developer (2027.02 ~ )
